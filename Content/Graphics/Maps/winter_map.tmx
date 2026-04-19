@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.12.1" orientation="orthogonal" renderorder="right-down" width="30" height="30" tilewidth="32" tileheight="32" infinite="0" nextlayerid="4" nextobjectid="1">
+ <tileset firstgid="1" source="../Tilesets/winter_tiles.tsx"/>
+ <layer id="3" name="Background" width="30" height="30">
+  <data encoding="base64" compression="zlib">
+   eJztwwENAAAMw6DOv+kLOSSsmqqqqu8ezqADhQ==
+  </data>
+ </layer>
+ <layer id="1" name="Ground" width="30" height="30">
+  <data encoding="base64" compression="zlib">
+   eJztlM0KgzAMgIPIrHjwZ6ehgld3ne//bFaoUEpj06ytjPXwXdqQLylNGgBoIlAors5bSRfBu0oWg7fmfShCe03nSfaG5WNxbtp9LK+Lf/Xa8JnrUkGNfxHcVQQvpYbQ+8ynhsNdK1K7B4nQGBK5hQVOztrBGTMizm+8vSXX0/BiTgG8P3eVk+rl/HeqF3vnCXj7Dss5GV6dEDNO6ZcyX749c71YDSm93Dmab/K69kYm8yvsBUonnQ==
+  </data>
+ </layer>
+ <layer id="2" name="Obstacles" width="30" height="30">
+  <data encoding="base64" compression="zlib">
+   eJztlkEKwCAMBH2M1/Zq//+yNtCFIhF6yG5AHdirowaSlMLleFLfnGSX51S6eyeyvXF4tbVcIifTk+n0/pV59iiRb1X7QPvhZTO6g5LVvN8/V5Pl3cyH9WvVrgbf7PMVrNIT+5mfscOo6prhNDBvIp03ca4T1w==
+  </data>
+ </layer>
+</map>

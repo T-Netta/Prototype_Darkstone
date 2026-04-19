@@ -1,0 +1,58 @@
+{
+  "Monsters": [
+    {
+      "Name": "Daemon",
+      "Health": 75,
+      "Attack": 15,
+      "Defense": 15,
+      "Speed": 8,
+      "Archetype": "Corporeal",
+      "Moves": ["Tackle", "BodySlam"]
+    },
+    {
+      "Name": "Banshee",
+      "Health": 30,
+      "Attack": 25,
+      "Defense": 5,
+      "Speed": 15,
+      "Archetype": "Incorporeal",
+      "Moves": ["Screech", "Wail"]
+    },
+    {
+      "Name": "Slime",
+      "Health": 15,
+      "Attack": 15,
+      "Defense": 15,
+      "Speed": 10,
+      "Archetype": "Semicorporeal",
+      "Moves": ["Sling", "Encapsulate"]
+    },
+    {
+      "Name": "Rakasar",
+      "Health": 45,
+      "Attack": 20,
+      "Defense": 5,
+      "Speed": 20,
+      "Archetype": "Corporeal",
+      "Moves": ["Peck", "Screech"]
+    },
+    {
+      "Name": "Wraith",
+      "Health": 25,
+      "Attack": 18,
+      "Defense": 25,
+      "Speed": 10,
+      "Archetype": "Incorporeal",
+      "Moves": ["Wail", "Haunt"]
+    },
+     {
+      "Name": "Discuth",
+      "Health": 15,
+      "Attack": 15,
+      "Defense": 15,
+      "Speed": 10,
+      "Archetype": "Semicorporeal",
+      "Moves": ["Sling", "Leech"]
+    }
+  ]
+}
